@@ -1,0 +1,17 @@
+[
+    {
+        "title": "bilal",
+        "id": 1,
+        "completed": true
+    },
+    {
+        "title": "i am making todo",
+        "id": 3,
+        "completed": false
+    },
+    {
+        "title": "i have to make a production grade todo app",
+        "id": 4,
+        "completed": false
+    }
+]
